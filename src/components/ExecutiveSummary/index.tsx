@@ -1,43 +1,29 @@
+import styles from "./styles.module.css";
+
 export default function ExecutiveSummary() {
   return (
-    <section
-      style={{
-        border: "1px solid #ddd",
-        borderRadius: "12px",
-        padding: "24px",
-        marginBottom: "40px",
-        background: "#ffffff",
-        boxShadow: "0 4px 12px rgba(0,0,0,0.08)"
-      }}
-    >
-      <h2>Executive Summary</h2>
+    <div className={styles.summaryGrid}>
 
-      <table style={{ width: "100%" }}>
-        <tbody>
+      <div className={styles.summaryCard}>
+        <h4>Institution Progress</h4>
+        <p>35%</p>
+      </div>
 
-          <tr>
-            <td><strong>Institution Progress</strong></td>
-            <td>35%</td>
-          </tr>
+      <div className={styles.summaryCard}>
+        <h4>Current Sprint</h4>
+        <p>Sprint 8</p>
+      </div>
 
-          <tr>
-            <td><strong>Current Sprint</strong></td>
-            <td>Sprint 8</td>
-          </tr>
+      <div className={styles.summaryCard}>
+        <h4>Institution Health</h4>
+        <p>Healthy</p>
+      </div>
 
-          <tr>
-            <td><strong>Institution Health</strong></td>
-            <td>Healthy</td>
-          </tr>
+      <div className={styles.summaryCard}>
+        <h4>Next Milestone</h4>
+        <p>Governance Framework</p>
+      </div>
 
-          <tr>
-            <td><strong>Next Milestone</strong></td>
-            <td>Governance Framework</td>
-          </tr>
-
-        </tbody>
-      </table>
-
-    </section>
+    </div>
   );
 }

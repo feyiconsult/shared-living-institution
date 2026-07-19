@@ -4,6 +4,7 @@ import styles from "./index.module.css";
 
 import ExecutiveSummary from "@site/src/components/ExecutiveSummary";
 import DashboardCard from "@site/src/components/DashboardCard";
+import Sidebar from "@site/src/components/Sidebar";
 
 export default function Home(): ReactNode {
   return (
@@ -12,6 +13,12 @@ export default function Home(): ReactNode {
       description="Shared-Living Institution"
     >
       <main className={styles.dashboard}>
+
+  <div className={styles.layout}>
+
+    <Sidebar />
+
+    <div className={styles.content}>
         <h1>Shared-Living Institution</h1>
 
         <p className={styles.subtitle}>
@@ -42,6 +49,8 @@ export default function Home(): ReactNode {
             />
           </div>
         </section>
+        </div>
+        </div>
       </main>
     </Layout>
   );

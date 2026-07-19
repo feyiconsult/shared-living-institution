@@ -1,0 +1,25 @@
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  background: #1f2937;
+  color: white;
+  padding: 24px;
+  border-radius: 10px;
+}
+
+.title{
+  margin-bottom:30px;
+  font-size:24px;
+}
+
+.link{
+  display:block;
+  color:white;
+  text-decoration:none;
+  padding:12px 0;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.link:hover{
+  color:#7dd3fc;
+}

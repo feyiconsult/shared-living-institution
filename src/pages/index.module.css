@@ -1,5 +1,5 @@
 .dashboard {
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto;
   padding: 40px;
 }
@@ -59,4 +59,12 @@
 
 .button:hover {
   background: #256c45;
+}
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+.content {
+  flex: 1;
 }

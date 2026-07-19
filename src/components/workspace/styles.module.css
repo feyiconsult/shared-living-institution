@@ -1,0 +1,33 @@
+.workspace {
+  display: grid;
+  grid-template-columns: 240px 1fr 280px;
+  gap: 24px;
+  width: 100%;
+}
+
+.navigation {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  min-height: 700px;
+}
+
+.main {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.content {
+  margin-top: 24px;
+}
+
+.inspector {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  min-height: 700px;
+}
